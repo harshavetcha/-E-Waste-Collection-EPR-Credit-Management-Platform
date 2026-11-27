@@ -1,5 +1,5 @@
 # ReCircuit: E-Waste Collection & EPR Credit Management Platform
-
+Live Link :- https://ewaste-epr-platform.vercel.app/
 A Next.js (React) web app that connects **citizens**, **authorized collection centers**, **recyclers** and **producer organizations**. Administrators keep **auditable recycling and EPR (Extended Producer Responsibility) records**.
 
 > Demo build: there is no database. All data lives in the browser (localStorage), and it starts with realistic seed data. Use the ↺ button in the navbar to reset it.
